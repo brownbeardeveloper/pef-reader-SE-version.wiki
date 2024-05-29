@@ -1,7 +1,7 @@
 # Instruktion för Digital punktläsare webbapplikationen
 Denna applikation är utformad för att göra det enklare för användare utan eller med synnedsättning att få tillgång till punktskriftsböcker digitalt och läsa dem direkt i webbläsaren.
 
-### Följ dessa enkla steg för att använda applikationen effektivt:
+**Följ dessa enkla steg för att använda applikationen effektivt:**
 
 **1. Ladda upp filen:**
 Klicka på knappen "Ladda upp fil" för att välja en punktskriftsfil (.pef) från din enhet.
