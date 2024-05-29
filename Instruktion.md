@@ -9,8 +9,8 @@ Klicka på knappen "Ladda upp fil" för att välja en punktskriftsfil (.pef) fr�
 **2. Välj läsläge:**
 Du kan välja mellan två läslägen:
 
-"Löpande text": Texten visas löpande på webbsidan med längre rader för en kontinuerlig läsupplevelse.
-"Sida för sida": Varje sida från boken visas som en separat sida på webbsidan med samma radlängd som i den ursprungliga boken.
+_* "Löpande text": Texten visas löpande på webbsidan med längre rader för en kontinuerlig läsupplevelse._
+*** "Sida för sida": Varje sida från boken visas som en separat sida på webbsidan med samma radlängd som i den ursprungliga boken.**
 
 **3. Byt visningsläge:**
 Du kan också välja mellan två visningslägen:
